@@ -1,0 +1,21 @@
+# Dependencies and build output
+frontend/node_modules/
+frontend/dist/
+backend/**/bin/
+backend/**/obj/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+backend/EngiMind.API/appsettings.Development.json
+
+# IDE and operating system files
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+Thumbs.db
+Desktop.ini
